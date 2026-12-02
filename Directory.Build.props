@@ -1,0 +1,27 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>CS1591</NoWarn>
+    <Deterministic>true</Deterministic>
+    <Version>0.1.0-alpha.1</Version>
+    <MonicaVersion>1.0.0-dapr-archive.re17dcef788f1</MonicaVersion>
+    <MonicaRevision>e17dcef788f1f586ea7bcb8b42285abdddbb931f</MonicaRevision>
+    <Authors>Tairitsua</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/Tairitsua/Tairitsua.Monica.Dapr.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageProjectUrl>https://github.com/Tairitsua/Tairitsua.Monica.Dapr</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>monica-compatibility-mark.png</PackageIcon>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)README.md;$(MSBuildThisFileDirectory)monica-compatibility-mark.png"
+          Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

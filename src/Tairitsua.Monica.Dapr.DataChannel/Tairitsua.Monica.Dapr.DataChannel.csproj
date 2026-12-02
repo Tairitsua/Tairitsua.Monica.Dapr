@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageDescription>Archived Dapr input and output bindings for Monica DataChannel.</PackageDescription>
+    <PackageTags>monica;monica-ecosystem-v1;dapr;archive</PackageTags>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Monica.DataChannel" Version="[$(MonicaVersion)]" />
+    <ProjectReference Include="../Tairitsua.Monica.Dapr/Tairitsua.Monica.Dapr.csproj" />
+  </ItemGroup>
+</Project>

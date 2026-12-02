@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Tairitsua.Monica.Dapr/Tairitsua.Monica.Dapr.csproj" />
+    <Project Path="src/Tairitsua.Monica.Dapr.DataChannel/Tairitsua.Monica.Dapr.DataChannel.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Test.Tairitsua.Monica.Dapr/Test.Tairitsua.Monica.Dapr.csproj" />
+    <Project Path="tests/Test.Tairitsua.Monica.Dapr.DataChannel/Test.Tairitsua.Monica.Dapr.DataChannel.csproj" />
+  </Folder>
+</Solution>

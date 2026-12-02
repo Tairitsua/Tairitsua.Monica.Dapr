@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageDescription>Archived Dapr providers and diagnostics for the Monica framework.</PackageDescription>
+    <PackageTags>monica;monica-ecosystem-v1;dapr;archive</PackageTags>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Dapr.AspNetCore" Version="1.18.4" />
+    <PackageReference Include="Dapr.Client" Version="1.18.4" />
+    <PackageReference Include="Dapr.DistributedLock" Version="1.18.4" />
+    <PackageReference Include="Dapr.Messaging" Version="1.18.4" />
+    <PackageReference Include="Dapr.Actors.AspNetCore" Version="1.18.4" />
+    <PackageReference Include="Dapr.Actors" Version="1.18.4" />
+    <PackageReference Include="Monica.Core" Version="[$(MonicaVersion)]" />
+    <PackageReference Include="Monica.EventBus" Version="[$(MonicaVersion)]" />
+    <PackageReference Include="Monica.Framework" Version="[$(MonicaVersion)]" />
+    <PackageReference Include="Monica.HealthCheck" Version="[$(MonicaVersion)]" />
+    <PackageReference Include="Monica.Invocation" Version="[$(MonicaVersion)]" />
+    <PackageReference Include="Monica.Locker" Version="[$(MonicaVersion)]" />
+    <PackageReference Include="Monica.StateStore" Version="[$(MonicaVersion)]" />
+    <PackageReference Include="Monica.WebApi" Version="[$(MonicaVersion)]" />
+  </ItemGroup>
+</Project>
