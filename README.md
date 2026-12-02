@@ -65,7 +65,7 @@ For a web host, finish the Monica lifecycle with `app.UseMonica()` and `app.MapM
 
 ## Migrate to current Monica
 
-- Use the native Kafka EventBus provider for cross-process events and the native Kafka endpoint for DataChannel streams. Moving existing Kafka-backed pub/sub requires an explicit format cutover. Pause publishers, drain pending Outbox entries and CloudEvents with the original consumer, record the next offset of each partition, and initialize the new consumer groups at those offsets before resuming native publishers. Native Monica Kafka uses raw JSON plus Monica headers.
+- Use the native Kafka EventBus provider for cross-process events and the native Kafka endpoint for DataChannel streams. Moving existing Kafka-backed pub/sub requires an explicit format cutover. Pause publishers and let the original provider deliver pending Outbox entries. Drain CloudEvents with the original consumers, record each partition's next offset, and initialize the new consumer groups at those offsets before resuming native publishing. Native Monica Kafka uses raw JSON plus Monica headers.
 - Use the Redis State Store, a Medallion lock provider and HTTP application invocation for those respective capabilities. Check state keys, serialization and coordination scope before moving existing data or lock consumers.
 - If an application owns an EF Core Kafka console database, include a migration removing the obsolete `DaprPubSubName` and `IsDaprBacked` columns from `mo_eventbus_kafka_clusters`.
 

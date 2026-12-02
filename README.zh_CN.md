@@ -65,7 +65,7 @@ Web 宿主继续调用 `app.UseMonica()` 和 `app.MapMonica()`。从原官方包
 
 ## 迁移到当前 Monica
 
-- 跨进程事件和 DataChannel 流可改用原生 Kafka。切换已有的 Dapr Kafka pub/sub 时，先暂停生产者，使用原消费者排空 Outbox 和 CloudEvent，记录各分区的下一消费位点，再为新消费组设置位点并恢复生产。原生 Kafka 使用原始业务 JSON 和 Monica 消息头。
+- 跨进程事件和 DataChannel 流可改用原生 Kafka。切换已有的 Dapr Kafka pub/sub 时，先暂停生产者，让原 Provider 发完 Outbox 待发送记录。使用原消费者排空 CloudEvent，记录各分区的下一消费位点，再为新消费组设置位点并恢复生产。原生 Kafka 使用原始业务 JSON 和 Monica 消息头。
 - 状态存储、分布式锁和跨进程调用可分别改用 Redis State Store、Medallion 锁 Provider 和 HTTP 应用调用。切换前核对存储键格式、序列化和锁的协调范围。
 - 自有 EF Core Kafka 控制台数据库的应用，需要为 `mo_eventbus_kafka_clusters` 生成迁移，删除废弃的 `DaprPubSubName` 和 `IsDaprBacked` 列。
 
